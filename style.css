@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Light Theme (default) */
+body {
+  background-color: #f4f6ff;
+  color: #222;
+  text-align: center;
+  padding: 60px;
+}
+
+/* Dark Theme */
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Toggle Container */
+.theme-toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+/* Icons */
+.icon {
+  font-size: 20px;
+}
+
+/* Switch Design */
+.switch {
+  position: relative;
+  width: 54px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+}
+
+.slider {
+  position: absolute;
+  background: #ccc;
+  border-radius: 30px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  cursor: pointer;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  background: #fff;
+  border-radius: 50%;
+  left: 3px;
+  bottom: 3px;
+  transition: transform 0.4s;
+}
+
+/* Checked State */
+input:checked + .slider {
+  background: #4a6cff;
+}
+
+input:checked + .slider::before {
+  transform: translateX(28px);
+}
